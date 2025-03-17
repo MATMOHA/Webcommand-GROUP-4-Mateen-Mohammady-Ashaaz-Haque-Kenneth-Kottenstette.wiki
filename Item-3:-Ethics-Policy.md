@@ -24,6 +24,7 @@ Alex Kipman is a Brazilian software engineer and inventor, best known for his wo
 Alex has immense domain-specific knowledge on the type of technology WebCommand is using to help make the software performant and accurate.
 
 _**Tim Sweeney**_
+
 Tim Sweeney is an American programmer, entrepreneur, and the founder of Epic Games. Born in 1970, he started programming at a young age and founded Epic Games in 1991. He is best known for creating the Unreal Engine, one of the most widely used game engines, and overseeing the development of hit games like Unreal Tournament, Gears of War, and Fortnite. 
 
 Being the founder of one of the biggest digital distribution services alongside Steam, Sweeney could help WebCommand reach even more gamers, as well as provide input based on his vast experience in the gaming industry. 
