@@ -19,6 +19,7 @@ Our purpose is to make fitness into something that people enjoy and look forward
 **1.B.4 Key Questions**
 
 How to spread awareness and market our technology?
+
 How to make the technology easy to use, performant, and accurate?
 
 
