@@ -13,6 +13,7 @@ _**Gabe Newell**_
 	
 	Gabe Newell, more commonly referred to as Gaben, is the co-founder and CEO of Valve Corporation, the company behind Steam, the largest digital distribution service for video games, and large game franchises such as Portal, Half-Life, and Counter-Strike. Before founding Valve Corporation in 1996, Newell was working at Microsoft, contributing to early versions of the Windows operating system. Newell’s expertise in the gaming industry and ties with Steam would make him a valuable asset for making WebCommand the best it can be and also pushing WebCommand to millions of users. 
 
+
 Gabe has an incredible amount of industry experience in not only creating video games, but distributing them and could help provide great insights and business strategy.
 
 
