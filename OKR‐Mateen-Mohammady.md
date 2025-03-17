@@ -1,1 +1,2 @@
-[OKR.pdf](https://github.com/user-attachments/files/19296220/OKR.pdf)
+
+![gorr](https://github.com/user-attachments/assets/33c32e17-c280-43aa-9dd8-29e8899d6a23)
