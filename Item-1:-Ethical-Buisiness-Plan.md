@@ -22,5 +22,6 @@ How to spread awareness and market our technology?
 
 How to make the technology easy to use, performant, and accurate?
 
-
-
+![OKR-1](https://github.com/user-attachments/assets/c7f45f6c-c8b6-4660-848b-cbe0dbaecf75)
+![OKR-2](https://github.com/user-attachments/assets/df813879-b450-4653-b696-d4681ad9a74f)
+![OKR-3](https://github.com/user-attachments/assets/3b50afb1-8aa5-40e1-8453-c189e69c6a69)
