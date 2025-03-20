@@ -1,1 +1,5 @@
-[OKR - Kenneth Kottenstette.pdf](https://github.com/user-attachments/files/19372618/OKR.-.Kenneth.Kottenstette.pdf)
+![OKR - Kenneth Kottenstette-1](https://github.com/user-attachments/assets/59404c0f-52a1-4fe4-a526-01e41adfc34b)
+![OKR - Kenneth Kottenstette-2](https://github.com/user-attachments/assets/6fa5c156-b1fd-4348-a660-7294011c2404)
+![OKR - Kenneth Kottenstette-3](https://github.com/user-attachments/assets/35b28e02-8cdc-4548-b751-ec2360950f90)
+![OKR - Kenneth Kottenstette-4](https://github.com/user-attachments/assets/9176c020-bbf0-4cc4-9e15-4e9d46a87f4c)
+![OKR - Kenneth Kottenstette-5](https://github.com/user-attachments/assets/ba9e595e-419d-4d01-ad1a-77dea3109331)
