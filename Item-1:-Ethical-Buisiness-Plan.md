@@ -4,7 +4,8 @@ WebCommand
 
 **1.B.1 Goals**
 
-The goals of our product WebCommand are focused on creating a seamless and integrated motion tracking technology that brings the worlds of gaming and fitness together for health and enjoyment. 
+The goals of our product WebCommand are focused on creating a seamless and integrated motion tracking technology that brings the worlds of gaming and fitness together for health and enjoyment. By leveraging advanced motion-tracking algorithms, WebCommand ensures accurate, real-time movement detection that enhances gameplay while promoting physical activity.
+
 
 **1.B.2 Idea Origination**
 
