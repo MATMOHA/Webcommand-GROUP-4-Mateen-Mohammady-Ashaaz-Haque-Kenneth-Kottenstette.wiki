@@ -37,3 +37,24 @@ How to make the technology easy to use, performant, and accurate?
 ![OKR-3](https://github.com/user-attachments/assets/3b50afb1-8aa5-40e1-8453-c189e69c6a69)
 
 
+
+
+
+
+
+![v2CS Responsib, pg13 table of contents-1](https://github.com/user-attachments/assets/644fa33b-e754-454c-96d1-d447aa301aed)
+
+
+![v2CS Responsib, pg13 table of contents-2](https://github.com/user-attachments/assets/7f85d7fb-90f8-4fef-b24d-3804e9fc297b)
+
+
+
+
+![v2CS Responsib, pg13 table of contents-3](https://github.com/user-attachments/assets/8f465b2a-ef44-4a2a-9891-7f07111289f9)
+
+![v2CS Responsib, pg13 table of contents-4](https://github.com/user-attachments/assets/d971c2f5-46ed-489c-bc31-b0a8dead704e)
+
+
+
+
+
