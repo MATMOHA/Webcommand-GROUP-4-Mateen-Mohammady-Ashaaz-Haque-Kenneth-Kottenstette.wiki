@@ -22,20 +22,14 @@ How to spread awareness and market our technology?
 
 How to make the technology easy to use, performant, and accurate?
 
+![Copy of OKR Final-1](https://github.com/user-attachments/assets/b78724f2-f5e8-4e3b-8b7f-88b3e9164d06)
+![Copy o
+![Copy of OKR Final-3](https://github.com/user-attachments/assets/d0e883f9-7396-41d8-84d0-c149b7463a4a)
+f OKR Final-2](https://github.com/user-attachments/assets/90e58327-423c-4b77-a82f-6b6112b0c7ab)
+
+
+
 ![OKR-1](https://github.com/user-attachments/assets/c7f45f6c-c8b6-4660-848b-cbe0dbaecf75)
 ![OKR-2](https://github.com/user-attachments/assets/df813879-b450-4653-b696-d4681ad9a74f)
 ![OKR-3](https://github.com/user-attachments/assets/3b50afb1-8aa5-40e1-8453-c189e69c6a69)
-
-![Copy of OKR Final-1](https://github.com/user-attachm
-![Copy of OKR Final-2](https://github.com/user-attachments/assets/b7854f9a-be33-4808-97ec-64775a719db6)
-ents/assets/bf72477d-0f82-49a9-b7ec-853c250dffc8)
-![Copy of OKR Final-3](https://github.com/user-attachments/assets/2797536d-8f26-4894-9678-d37b873b6b33)
-
-![new_okr-1](https://github.com/user-attachments/assets/2cf19255-c756-43f0-a98f-7795b792f4b2)
-![new_okr-4](https://github.com/user-attachments/assets/63e02cfe-8aef-4b5e-b474-7197d40ff900)
-
-![new_okr-2](https://github.com/user-att
-![new_okr-3](https://github.com/user-attachments/assets/d18fa3c3-62a3-4086-a2a3-1ab80a5b1dd5)
-achments/assets/b47effb1-fe44-465b-b535-feebaf991752)
-
 
