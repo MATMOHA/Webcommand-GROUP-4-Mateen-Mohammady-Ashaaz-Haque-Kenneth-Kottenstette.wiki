@@ -25,3 +25,8 @@ How to make the technology easy to use, performant, and accurate?
 ![OKR-1](https://github.com/user-attachments/assets/c7f45f6c-c8b6-4660-848b-cbe0dbaecf75)
 ![OKR-2](https://github.com/user-attachments/assets/df813879-b450-4653-b696-d4681ad9a74f)
 ![OKR-3](https://github.com/user-attachments/assets/3b50afb1-8aa5-40e1-8453-c189e69c6a69)
+
+![Copy of OKR Final-1](https://github.com/user-attachm
+![Copy of OKR Final-2](https://github.com/user-attachments/assets/b7854f9a-be33-4808-97ec-64775a719db6)
+ents/assets/bf72477d-0f82-49a9-b7ec-853c250dffc8)
+![Copy of OKR Final-3](https://github.com/user-attachments/assets/2797536d-8f26-4894-9678-d37b873b6b33)
