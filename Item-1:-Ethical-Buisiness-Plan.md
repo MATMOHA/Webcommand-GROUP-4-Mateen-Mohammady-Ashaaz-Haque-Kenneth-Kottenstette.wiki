@@ -15,7 +15,7 @@ A desire to use technology to help people by incorporating fitness and video gam
 
 **1.B.3 Purpose/Values/Mission**
 
-Our purpose is to make fitness into something that people enjoy and look forward to doing, rather than a chore. Our values are to promote health and wellness. Our mission is to provide an easy and fun way for gamers to stay active. 
+Our purpose is to make fitness into something that people enjoy and look forward to doing, rather than a chore. We aim to make fitness an engaging and enjoyable experience, encouraging players to stay active while gaming. Our values are to promote health and wellness in gamers by providing them with a new way to play their favorite games that involves physical activity using our top of the line motion tracking technology.  Our mission is to provide an easy and fun way for gamers to stay active. 
 
 **1.B.4 Key Questions**
 
