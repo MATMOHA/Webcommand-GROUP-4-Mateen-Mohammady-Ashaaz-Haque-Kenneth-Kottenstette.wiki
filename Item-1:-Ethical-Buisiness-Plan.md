@@ -2,26 +2,15 @@
 
 WebCommand
 
-**1.B.1 Goals**
+**1.B. Long-Term Vision Statement**
 
-The goals of our product WebCommand are focused on creating a seamless and integrated motion tracking technology that brings the worlds of gaming and fitness together for health and enjoyment. By leveraging advanced motion-tracking algorithms, WebCommand ensures accurate, real-time movement detection that enhances gameplay while promoting physical activity.
+WebCommand’s long-term goal is to revolutionize fitness by making it fun and engaging through motion-based gaming. We aim to create a seamless platform where gaming and exercise blend naturally, helping users stay active while enjoying what they love.
 
+The idea was born from a desire to solve a common problem many people view fitness as a chore. By combining this need with our passion for technology and gaming, we saw an opportunity to turn physical activity into an enjoyable experience. Inspiration came from both academic environments that encouraged creative thinking and real-world observations of how hard it is for people to stay consistent with fitness.
 
-**1.B.2 Idea Origination**
+Our purpose is to reimagine fitness as something exciting. We value health, accessibility, and innovation. Our mission is to deliver a user-friendly, effective, and entertaining way to stay active, especially for gamers who may struggle with traditional workouts.
 
-A desire to use technology to help people by incorporating fitness and video games as well as to provide a new, fun experience for gamers. Many people in our current time find fitness to be a chore they have to force themselves to do, but by incorporating something many people enjoy doing, such as gaming, with fitness, a lot more people will be able to stick with their fitness goals. 
-
-
-
-**1.B.3 Purpose/Values/Mission**
-
-Our purpose is to make fitness into something that people enjoy and look forward to doing, rather than a chore. We aim to make fitness an engaging and enjoyable experience, encouraging players to stay active while gaming. Our values are to promote health and wellness in gamers by providing them with a new way to play their favorite games that involves physical activity using our top of the line motion tracking technology.  Our mission is to provide an easy and fun way for gamers to stay active. 
-
-**1.B.4 Key Questions**
-
-How to spread awareness and market our technology?
-
-How to make the technology easy to use, performant, and accurate?
+To guide our efforts, we focus on a few key questions: How can we spread awareness and reach the people who need this most? How can we ensure our technology is simple, reliable, and enjoyable to use? And how can we stay passionate and innovative while making a real impact on people's lives?
 
 ![Copy of OKR Final-1](https://github.com/user-attachments/assets/c216cbf9-ca06-4a5f-95d5-7446e970295d)
 ![Copy of OKR Final-2](https://github.com/user-attachments/assets/2dc41aea-b5a3-48bd-bf17-32c9aa73d7f8)
